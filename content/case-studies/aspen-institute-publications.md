@@ -59,5 +59,4 @@ We treated this effort as a publishing systems engagement, not a one-off graphic
 
 **Stronger positioning:** The refreshed materials made Aspen’s policy insights more compelling, earning recognition across cohorts and partner briefs.
 ::
-**Related services:** [Editorial Design](#) | [Design Systems for Research Organizations](#) | [Capability Building](#)
 ::prose-section

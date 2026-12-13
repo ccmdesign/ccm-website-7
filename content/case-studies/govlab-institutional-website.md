@@ -48,17 +48,14 @@ Building sustainable design autonomy required fundamental shifts in how we appro
 **Flagship Website as Living Laboratory:**
 The institutional website became more than GovLab's digital home—it established the design language for everything that followed. Bold typography created hierarchy without clutter. Strategic color coding differentiated research areas. Grid-based layouts provided structure while allowing content flexibility. Every design decision balanced aesthetic sophistication with practical implementation by non-designers.
 
-[IMAGE: GovLab website homepage showcasing the typography-driven design system with bold colors and clear information hierarchy]
 
 **Comprehensive Component Ecosystem:**
 We built beyond basic UI elements. The system included specialized modules for research presentation, data visualization templates, event promotion layouts, and publication displays. Each component shipped with three essentials: accessibility compliance, SEO optimization, and responsive behavior. This completeness meant teams could build sophisticated products without compromising quality.
 
-[IMAGE: Component library showing the range from basic buttons to complex research presentation modules, all with consistent design language]
 
 **Self-Service Design Portal:**
 The documentation site became GovLab's most-used resource. Pattern libraries showed real examples. Code snippets enabled instant implementation. Decision trees helped teams choose appropriate components. Most importantly, the portal taught design thinking—explaining not just what to use but why. This educational approach transformed every team member into a design advocate.
 
-[IMAGE: Documentation portal interface showing how teams can search, learn, and implement design patterns independently]
 ::
 ::prose-section
 
@@ -78,7 +75,6 @@ The documentation site became GovLab's most-used resource. Pattern libraries sho
 
 Whether you're launching multiple initiatives, scaling research programs, or seeking sustainable design independence, strategic infrastructure investment multiplies your capacity for innovation. Let's explore how design systems can transform your team from dependent to autonomous.
 
-**[Schedule a consultation to discuss your design system strategy →](#)**
+**[Schedule a consultation to discuss your design system strategy →](/contact)**
 
-*Related services: [Design Systems](#) | [Team Training & Capability Building](#) | [Digital Infrastructure Strategy](#)*
 ::

@@ -40,7 +40,7 @@ definePageMeta({
 
 const config = useRuntimeConfig()
 useSeoMeta({
-  title: `About - ${config.public.siteName}`,
+  title: 'About',
   description: aboutPage.description,
   ogTitle: `About - ${config.public.siteName}`,
   ogDescription: aboutPage.description,

@@ -136,7 +136,7 @@ const { data: workItem } = await useAsyncData(`work-${slugParam}`, () => {
 
 const config = useRuntimeConfig()
 useSeoMeta({
-  title: workItem.value?.title ? `${workItem.value.title} - ${config.public.siteName}` : config.public.siteName,
+  title: workItem.value?.title || 'Work',
   description: workItem.value?.description || workItem.value?.tagline || config.public.siteDescription,
   ogTitle: workItem.value?.title || config.public.siteName,
   ogDescription: workItem.value?.description || workItem.value?.tagline || config.public.siteDescription,

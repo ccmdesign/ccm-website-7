@@ -45,17 +45,14 @@ Building lasting autonomy required fundamental shifts in how we approached desig
 **Comprehensive Design System Infrastructure:**
 We built more than a component library—we created complete design infrastructure. The refreshed brand identity established visual foundations. The component library provided building blocks from basic buttons to complex data visualizations. Every element included three critical pieces: visual design specifications, accessibility compliance notes, and ready-to-implement code snippets. This trinity ensured quality remained consistent regardless of who built new features.
 
-[IMAGE: Design system documentation interface showing the component library with live previews, code snippets, and accessibility guidelines]
 
 **Six-Product Transformation:**
 Rather than theoretical system design, we proved the concept by transforming 360Giving's entire digital portfolio. The institutional website, data platform, resources hub, standards documentation, and the design system itself—all rebuilt using the new components. This comprehensive implementation established patterns, demonstrated possibilities, and created a living reference for future development.
 
-[IMAGE: Before/after grid showing six products evolving from fragmented interfaces to a cohesive, professional product family]
 
 **Self-Service Development Portal:**
 The component library became a self-service development accelerator. Teams could browse components, preview variations, copy production-ready code, and implement immediately. No design approval bottlenecks. No translation errors. No consistency questions. This autonomy transformed development from a linear process into parallel innovation streams.
 
-[IMAGE: Developer portal showing how team members can search, preview, and implement components independently]
 
 ::
 ::prose-section
@@ -78,7 +75,6 @@ The component library became a self-service development accelerator. Teams could
 
 Whether you're managing a growing digital portfolio or seeking to empower your internal teams, strategic design systems create lasting independence. Let's explore how infrastructure investment can multiply your organization's capacity for innovation.
 
-**[Schedule a consultation to discuss your design system strategy →](#)**
+**[Schedule a consultation to discuss your design system strategy →](/contact)**
 
-*Related services: [Design Systems](#) | [Component Libraries](#) | [Team Training & Enablement](#)*
 ::

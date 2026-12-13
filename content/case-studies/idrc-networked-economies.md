@@ -57,5 +57,4 @@ The main challenge was distilling technical research—large, text-heavy, and co
 
 **Series that moves forward:** The visual approach became the playbook for future publications, ensuring consistency across AI, blockchain, gender, and related research.
 ::
-**Related services:** [Publication Design](#) | [Research Communication](#) | [Strategic Messaging](#)
 ::prose-section

@@ -24,7 +24,7 @@ const { data: caseStudy } = await useAsyncData(`case-study-${slugParam}`, () => 
 
 const config = useRuntimeConfig()
 useSeoMeta({
-  title: caseStudy.value?.title ? `${caseStudy.value.title} - ${config.public.siteName}` : config.public.siteName,
+  title: caseStudy.value?.title || 'Case studies',
   description: caseStudy.value?.tagline || caseStudy.value?.description || config.public.siteDescription,
   ogTitle: caseStudy.value?.title || config.public.siteName,
   ogDescription: caseStudy.value?.tagline || caseStudy.value?.description || config.public.siteDescription,
