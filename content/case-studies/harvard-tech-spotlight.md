@@ -50,17 +50,14 @@ Success required creating instant prestige while navigating unprecedented circum
 **Comprehensive Brand Identity System:**
 The distinctive logo anchored a complete visual ecosystem. We strategically balanced Harvard's traditional crimson with contemporary accent colors that spoke to innovation. Typography paired classical serifs for gravitas with modern sans-serifs for accessibility. This flexible system scaled from formal publications to social media, ensuring consistent prestige across every touchpoint where tech leaders would encounter the brand.
 
-[IMAGE: Brand identity system showing the Tech Spotlight logo applications across various media, from digital platforms to print materials]
 
 **Tech Spotlight Casebook Publication:**
 More than a winners' directory, the casebook became a designed artifact celebrating innovation in public service. Each of the 15 profiles—featuring giants like Google, IBM, and The New York Times—received full-spread treatment with carefully crafted narratives. The design elevated each story into a shareable testament to the winner's commitment to technology for good.
 
-[IMAGE: Casebook spreads showcasing winner profiles with sophisticated typography and generous white space that positions the award as prestigious recognition]
 
 **Digital Event Platform:**
 The website transcended typical event sites to become an immersive celebration space. Dynamic multimedia presentations replaced static winner announcements. Interactive elements enabled deeper engagement than physical events allow. The platform maintained ceremonial weight while enabling global participation, proving that digital experiences could enhance rather than compromise prestige.
 
-[IMAGE: Digital platform interface showing multimedia winner showcases and interactive elements that elevated the virtual ceremony experience]
 ::
 ::prose-section
 
@@ -83,7 +80,6 @@ The website transcended typical event sites to become an immersive celebration s
 
 Whether you're establishing prestigious recognition programs, convening industry leaders, or pivoting to digital experiences, strategic design ensures your launch commands immediate respect and participation from elite audiences.
 
-**[Schedule a consultation to discuss your award or recognition program →](#)**
+**[Schedule a consultation to discuss your award or recognition program →](/contact)**
 
-*Related services: [Brand Identity Design](#) | [Publication Design](#) | [Digital Event Platforms](#)*
 ::

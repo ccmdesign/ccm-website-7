@@ -59,5 +59,4 @@ We anchored everything in storytelling and usability.
 
 **Enduring partnership:** Facebook’s policy teams kept returning with new mandates, signaling trust in our ability to translate policy into tangible experiences.
 ::
-**Related services:** [Publication Design](#) | [Campaign Microsites](#) | [Design Operations](#)
 ::prose-section

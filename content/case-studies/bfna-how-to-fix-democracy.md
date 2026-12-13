@@ -48,17 +48,14 @@ Transforming policy content into binge-worthy programming required rethinking ev
 **Star-Treatment Video Platform:**
 Every element reinforced the entertainment paradigm. Democracy experts became series stars with professionally designed thumbnail "posters." Episode titles used cliffhanger psychology—"Can Democracy Survive Social Media?" instead of "Digital Policy Discussion Part 3." Playback controls, progress tracking, and autoplay features matched viewer expectations from Netflix. The interface made choosing a democracy discussion feel like selecting weekend entertainment.
 
-[IMAGE: Homepage grid showing democracy experts presented as series stars with compelling episode titles and professional thumbnails]
 
 **Behavioral Design Navigation:**
 We implemented the subtle psychology that keeps people browsing. "Because you watched..." recommendations connected related topics. Curated collections like "5 Episodes That Will Change How You Think About Voting" provided entry points. Progress bars showed partially watched episodes, triggering completion desire. The platform didn't organize content—it orchestrated discovery journeys.
 
-[IMAGE: Episode player interface with sophisticated recommendation engine showing "More Like This" and themed collections]
 
 **Multi-Platform Content Delivery:**
 Understanding modern media consumption meant designing for every context. The responsive platform delivered consistent experiences from morning commute podcasts to evening smart TV viewing. Seamless transitions between devices let viewers start on phones and finish on laptops. Every technical decision prioritized reducing friction between audience and content.
 
-[IMAGE: Platform shown across devices—smartphone, tablet, and smart TV—maintaining the streaming service experience]
 ::
 ::prose-section
 
@@ -78,6 +75,5 @@ Understanding modern media consumption meant designing for every context. The re
 
 Whether you're competing for attention with expert interviews, policy discussions, or educational programming, strategic design can transform your content from obligation to addiction. Let's explore how entertainment psychology can serve your mission.
 
-**[Schedule a consultation to discuss your content platform strategy →](#)**
+**[Schedule a consultation to discuss your content platform strategy →](/contact)**
 
-*Related services: [Video Platform Design](#) | [Content Strategy](#) | [Behavioral UX Design](#)*

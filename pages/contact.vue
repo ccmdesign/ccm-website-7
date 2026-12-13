@@ -152,7 +152,7 @@ const hero = useHeroContent()
 
 const config = useRuntimeConfig()
 useSeoMeta({
-  title: `Contact - ${config.public.siteName}`,
+  title: 'Contact',
   description: 'Get in touch with CCM Design. We use design, data, and emerging tech to help our clients stay clear and connected as the world changes.',
   ogTitle: `Contact - ${config.public.siteName}`,
   ogDescription: 'Get in touch with CCM Design. We use design, data, and emerging tech to help our clients stay clear and connected as the world changes.',

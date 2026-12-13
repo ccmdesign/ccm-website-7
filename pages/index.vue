@@ -122,6 +122,8 @@ definePageMeta({
 const hero = useHeroContent()
 
 const config = useRuntimeConfig()
+// The site title template appends the brand; the home title is the brand alone.
+useHead({ titleTemplate: '%s' })
 useSeoMeta({
   title: config.public.siteName,
   description: config.public.siteDescription,

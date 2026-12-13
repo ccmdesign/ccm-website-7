@@ -40,6 +40,14 @@ export default defineNuxtConfig({
     description: 'Insights on Design, Data, and Social Impact',
     defaultLocale: 'en'
   },
+  // Internal pages (admin, component docs, layout and visual tests) stay out of
+  // the sitemap and out of search.
+  sitemap: {
+    exclude: ['/admin/**', '/components/**', '/layouts/**', '/tests/**'],
+  },
+  robots: {
+    disallow: ['/admin', '/components', '/layouts', '/tests'],
+  },
   // The module was emitting an empty application/ld+json tag, which is invalid JSON.
   schemaOrg: {
     enabled: false,
@@ -100,7 +108,7 @@ export default defineNuxtConfig({
     preset: 'static',
     prerender: {
       crawlLinks: true,
-      routes: ['/', '/feed.xml', '/about', '/contact', '/privacy'],
+      routes: ['/', '/feed.xml', '/about', '/contact', '/privacy', '/services/design-subscription'],
       ignore: [
         '/layouts/**',
         '/layouts',

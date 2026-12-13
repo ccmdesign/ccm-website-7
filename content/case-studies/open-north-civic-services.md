@@ -55,5 +55,4 @@ Open North has been a trusted advisor on civic technology, but their brand and d
 
 **Long-term collaboration:** The work shows that good partnerships welcome a second chapter—Open North entrusted us with a complete rebuild because the first engagement had delivered value.
 ::
-**Related services:** [Brand Refresh](#) | [Accessible Web Development](#) | [Civic Engagement Design](#)
 ::prose-section

@@ -40,7 +40,7 @@ definePageMeta({
 
 const config = useRuntimeConfig()
 useSeoMeta({
-  title: `Privacy - ${config.public.siteName}`,
+  title: 'Privacy',
   description: privacyPage.description,
   ogTitle: `Privacy - ${config.public.siteName}`,
   ogDescription: privacyPage.description,

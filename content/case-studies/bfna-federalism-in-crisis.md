@@ -45,17 +45,14 @@ Creating clarity from complexity required three transformative design strategies
 **Two-Nation Comparative Structure:**
 The 100-page publication elegantly balanced depth with accessibility. American and German sections each received comprehensive treatment while the consistent framework emphasized comparisons. The national color systems didn't just differentiate—they created visual dialogue. Readers could flip between sections and instantly understand parallel structures, contrasting approaches, and shared challenges. Complex federalism concepts became tangible through visual consistency.
 
-[IMAGE: Publication spread showcasing the color transition system with American red/blue/white flowing into German black/red/yellow sections]
 
 **Multi-Level Information Architecture:**
 Every spread served triple duty. Bold chapter openers with striking typography established big-picture themes for executives. Detailed subsections with clear hierarchies guided policy analysts through nuances. Marginal notes and callout boxes provided teaching moments for educators. This layered approach meant a senator, professor, and student could use the same page productively—each extracting relevant insights at their needed depth.
 
-[IMAGE: Sample spread demonstrating the multi-level hierarchy with bold headlines, detailed analysis, and educational callouts]
 
 **Collaborative Design Excellence:**
 Our team approach—Juliana Andrade on creative direction and research, myself leading design direction, Fernando Xavier on typesetting—ensured every element served the publication's ambitious goals. The result transcended typical policy documents, creating a resource that government officials reference, professors assign, and students actually read.
 
-[IMAGE: Comparison pages showing how visual design makes complex constitutional differences immediately understandable]
 ::
 ::prose-section
 ## The Measurable Impact
@@ -76,7 +73,6 @@ Our team approach—Juliana Andrade on creative direction and research, myself l
 
 Whether you're presenting comparative research, multi-stakeholder findings, or educational content for diverse expertise levels, strategic design can transform density into clarity. Let's explore how visual storytelling can amplify your research impact.
 
-**[Schedule a consultation to discuss your policy publication strategy →](#)**
+**[Schedule a consultation to discuss your policy publication strategy →](/contact)**
 
-*Related services: [Publication Design](#) | [Information Architecture](#) | [Educational Resource Design](#)*
 ::

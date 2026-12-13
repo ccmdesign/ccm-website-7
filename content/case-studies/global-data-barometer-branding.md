@@ -57,5 +57,4 @@ The previous visual language did not reflect the Barometer’s analytical rigor,
 
 **Program amplification:** With the holistic identity, the Barometer’s mission resonated more clearly with funders, partners, and governments.
 ::
-**Related services:** [Brand Identity](#) | [Publication Design](#) | [Narrative Visualization](#)
 ::prose-section

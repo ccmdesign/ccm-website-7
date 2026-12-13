@@ -38,12 +38,10 @@ Rather than treating this as standard publication design, we recognized it as a 
 **100-Page Methodology Publication:**
 We created a masterclass in information architecture where every element served dual purposes—maintaining academic authority while enabling practitioner navigation. The four-phase methodology unfolded across carefully structured sections, with case studies from Monterrey, Boston, and Athens woven throughout as proof points. Typography and white space transformed density into clarity, making complex frameworks feel approachable.
 
-[IMAGE: Publication spread showing the four-phase methodology with strategic use of color coding and typography to guide readers through complex urban governance concepts]
 
 **Interactive Digital Platform:**
 The website transformed static content into dynamic exploration. Multiple entry points allowed city officials to jump directly to implementation tools while researchers could dive deep into theoretical foundations. The digital Matrix of People Engagement evolved from print concept to interactive tool, providing customized strategies based on specific urban contexts.
 
-[IMAGE: Interactive Matrix of People Engagement showing how the print framework became a dynamic digital tool for customized city strategies]
 
 Each deliverable reinforced our core mission: making groundbreaking urban innovation methodology immediately actionable for the practitioners who needed it most.
 
@@ -68,6 +66,5 @@ Each deliverable reinforced our core mission: making groundbreaking urban innova
 
 Complex research deserves presentation that matches its sophistication while reaching its intended audience. If your institution is developing methodologies, frameworks, or policy guidance that could influence positive change, let's discuss how strategic design can amplify your impact.
 
-**[Schedule a consultation to discuss your policy communication strategy →](#)**
+**[Schedule a consultation to discuss your policy communication strategy →](/contact)**
 
-*Related services: [Publication Design](#) | [Interactive Platforms](#) | [Information Architecture](#)*
